@@ -1,0 +1,26 @@
+import turtle as trtl
+
+painter = trtl.Turtle()
+painter.turtlesize(3)
+painter.pensize(5)
+
+
+painter.forward(100)
+painter.left(90)
+painter.forward(100)
+painter.left(90)
+painter.forward(100)
+painter.left(90)
+painter.forward(100)
+painter.left(30)
+painter.forward(100)
+painter.left(120)
+painter.forward(100)
+painter.penup()
+painter.goto(40,100)
+painter.left(210)
+painter.pendown()
+painter.forward(40)
+painter.left(90)
+painter.forward(10)
+painter.left(90)
